@@ -1,0 +1,2 @@
+conda activate Fa5
+snpEff build -genbank -v tb
